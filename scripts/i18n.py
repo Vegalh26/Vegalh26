@@ -20,4 +20,8 @@ def badge(x, y):
         return lang(code, f'<rect x="{on}" y="4" width="34" height="20" rx="10" fill="#E8B04F"/>'
                           f'<text x="57" y="18" {f} fill="{es}">ES</text><text x="93" y="18" {f} fill="{en}">EN</text>')
     return (f'<g transform="translate({x} {y})"><rect width="116" height="28" rx="14" fill="#3E2723" stroke="#E8B04F" stroke-opacity=".6"/>'
-            f'<text x="21" y="19" {f} fill="#E8B04F">&#8644;</text>{state("es")}{state("en")}</g>')
+            f'<text x="21" y="19" {f} fill="#E8B04F">&#8644;</text>{state("es")}{state("en")}'
+            # barra de progreso: se llena en 8 s y al completarse cambia el idioma
+            f'<rect x="8" y="33" width="100" height="5" rx="2.5" fill="#7A5646"/>'
+            f'<rect x="8" y="33" width="0" height="5" rx="2.5" fill="#E8B04F">'
+            f'<animate attributeName="width" values="0;100;0;100" keyTimes="0;0.5;0.5;1" dur="{CYCLE}" repeatCount="indefinite"/></rect></g>')
