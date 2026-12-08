@@ -1,95 +1,81 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=800&color=F72585&center=true&vCenter=true&width=600&lines=Hola%2C+soy+%5BVega%5D+%F0%9F%91%8B;Desarrolladora+autodidacta+%F0%9F%92%BB;Apps+multiplataforma+%7C+Bots+%7C+APIs;Traductora+de+juegos+retro+%F0%9F%8E%AE" alt="Typing SVG" />
-</h1>
-
 <p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="250">
+  <img src="assets/header.svg" alt="Vega · desarrolladora y traductora de juegos retro" width="100%" />
 </p>
 
-<h3 align="center">🎮 Dando una segunda vida a juegos antiguos, un byte a la vez 🎮</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=D98324&center=true&vCenter=true&width=620&lines=Dando+una+segunda+vida+a+juegos+antiguos+%F0%9F%8D%81;Un+byte+a+la+vez%2C+con+una+taza+de+t%C3%A9+al+lado+%F0%9F%8D%B5;Apps+%7C+Bots+%7C+APIs+%7C+Romhacking" alt="Typing SVG" />
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/PSP-8B5E3C?style=flat&logoColor=F2E3C6" />
+  <img src="https://img.shields.io/badge/PS%20Vita-C1440E?style=flat&logoColor=F2E3C6" />
+  <img src="https://img.shields.io/badge/NDS-D98324?style=flat&logoColor=3E2723" />
+  <img src="https://img.shields.io/badge/3DS-5C6B3C?style=flat&logoColor=F2E3C6" />
+  <img src="https://img.shields.io/badge/PC-8B5E3C?style=flat&logoColor=F2E3C6" />
+</p>
 
-### 🚀 Sobre mí
+<p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
 
-- 🔭 Autodidacta y desarrolladora de **aplicaciones multiplataforma**
-- 🌍 Traduzco juegos retro (**PSP · PS Vita · PC · NDS · 3DS**) — hacking y romhacking por amor al arte
+## 🍁 Sobre mí
+
+- 🌱 Autodidacta y desarrolladora de **aplicaciones multiplataforma**
+- 🎮 Traduzco juegos retro (**PSP · PS Vita · PC · NDS · 3DS**): hacking y romhacking por amor al arte
 - 🕸️ Creo webs random "porque sí" y experimentos raros
 - 🤖 Me pierdo entre **APIs**, bots y automatizaciones
-- ⚡ Siempre aprendiendo algo nuevo (o rompiendo algo viejo)
-
----
-
-### 🛠️ Stack & herramientas
+- 🍵 Siempre aprendiendo algo nuevo (o rompiendo algo viejo)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,dart,cs,c,cpp,php,html,css&theme=dark&perline=12" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,ionic,android,androidstudio,react,vue,angular,nodejs,express,unity&theme=dark&perline=12" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,firebase,git,github,gitlab,docker,linux,bash,vscode&theme=dark&perline=12" />
+  <img src="https://img.shields.io/badge/-té%20caliente-C1440E?style=flat-square" />
+  <img src="https://img.shields.io/badge/-juegos%20retro-D98324?style=flat-square" />
+  <img src="https://img.shields.io/badge/-otoño-E8B04F?style=flat-square&labelColor=E8B04F&color=E8B04F" />
+  <img src="https://img.shields.io/badge/-naturaleza-5C6B3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/-romhacking-8B5E3C?style=flat-square" />
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
 
-### 📊 Stats
+## 🧺 Ahora mismo
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vegalh26&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=Vegalh26&theme=radical&hide_border=true" width="48%" />
+  <img src="assets/now.svg" width="560" alt="Ahora mismo" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vegalh26&layout=compact&theme=radical&hide_border=true" width="50%" />
+<p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
+
+## 🌰 Mi caja de herramientas
+
+<p align="center"><b>Lenguajes</b><br>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,kotlin,dart,cs,c,cpp,php,html,css&perline=12" />
+</p>
+<p align="center"><b>Apps y frameworks</b><br>
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,vue,angular,nodejs,express,unity&perline=8" />
+</p>
+<p align="center"><b>Bases de datos y herramientas</b><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,firebase,git,github,gitlab,docker,linux,bash,vscode&perline=12" />
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
 
-### 🐍 Actividad reciente
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Vegalh26/Vegalh26/output/github-contribution-grid-snake.svg" />
-</p>
-
-### 🏆 Trofeos
+## 🍂 Mi bosque en números
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vegalh26&theme=radical&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-### ⏱️ Tiempo de código (WakaTime)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Vegalh26&theme=radical&hide_border=true" />
-</p>
-
----
-
-### 🎯 Proyectos destacados
-
-<p align="center">
-  <a href="https://github.com/Vegalh26/proyecto1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vegalh26&repo=proyecto1&theme=radical&hide_border=true" />
-  </a>
-  <a href="https://github.com/Vegalh26/proyecto2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vegalh26&repo=proyecto2&theme=radical&hide_border=true" />
-  </a>
-</p>
-
----
-
-### 📬 Conecta conmigo
-
-<p align="center">
-  <a href="mailto:v.lopez.hernandez.26@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://discord.com/users/vega_lh26"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://linkedin.com/in/vega-lópez-hernández-2b1435300/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <img src="assets/stats.svg" width="100%" alt="Estadísticas de GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
+  <img src="https://streak-stats.demolab.com/?user=Vegalh26&hide_border=true&border_radius=24&background=3E2723&ring=D98324&fire=C1440E&currStreakNum=F2E3C6&currStreakLabel=D98324&sideNums=F2E3C6&sideLabels=D98324&dates=A68A64" width="70%" alt="Racha de contribuciones" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
+
+## 💌 Hablemos
+
+<p align="center">
+  <a href="mailto:v.lopez.hernandez.26@gmail.com"><img src="https://img.shields.io/badge/Email-C1440E?style=flat&logo=gmail&logoColor=F2E3C6&labelColor=C1440E" height="28"></a>
+  <a href="https://discord.com/users/vega_lh26"><img src="https://img.shields.io/badge/Discord-8B5E3C?style=flat&logo=discord&logoColor=F2E3C6&labelColor=8B5E3C" height="28"></a>
+  <a href="https://linkedin.com/in/vega-lópez-hernández-2b1435300/"><img src="https://img.shields.io/badge/LinkedIn-5C6B3C?style=flat&logo=linkedin&logoColor=F2E3C6&labelColor=5C6B3C" height="28"></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Gracias por pasar" />
 </p>
