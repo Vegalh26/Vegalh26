@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Vega · desarrolladora y traductora de juegos retro" width="100%" />
+  <img src="assets/header.svg?v=2" alt="Vega · desarrolladora y traductora de juegos retro" width="100%" />
 </p>
 
 <p align="center"><sub>🌐 <b>ES ⇄ EN</b> · Las imágenes van cambiando entre español e inglés · The images switch between Spanish and English</sub></p>
@@ -50,7 +50,7 @@
 ## 🧺 Ahora mismo
 
 <p align="center">
-  <img src="assets/now.svg" width="560" alt="Ahora mismo" />
+  <img src="assets/now.svg?v=2" width="560" alt="Ahora mismo" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
@@ -91,7 +91,7 @@
 ## 🍂 Mi bosque en números
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="Estadísticas de GitHub" />
+  <img src="assets/stats.svg?v=2" width="100%" alt="Estadísticas de GitHub" />
 </p>
 
 <p align="center">
@@ -109,5 +109,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Gracias por pasar" />
+  <img src="assets/footer.svg?v=2" width="100%" alt="Gracias por pasar" />
 </p>
