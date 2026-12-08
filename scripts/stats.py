@@ -2,6 +2,7 @@
 import json, os, sys, urllib.request
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape
+from i18n import lang, badge
 
 USER = os.environ.get("GH_USER") or (sys.argv[1] if len(sys.argv) > 1 else "Vegalh26")
 TOKEN = os.environ.get("GITHUB_TOKEN")
@@ -38,22 +39,25 @@ else:
         except Exception:
             if r.get("language"): langs[r["language"]] = langs.get(r["language"], 0) + 1
     years = max(1, round((datetime.now(timezone.utc) - datetime.fromisoformat(user["created_at"].replace("Z", "+00:00"))).days / 365.25))
-rows = [("Repositorios", user["public_repos"], "#C1440E"), ("Estrellas", stars, "#D98324"),
-        ("Seguidores", user["followers"], "#E8B04F"), ("Años en GitHub", years, "#7C8F4A")]
+rows = [(("Repositorios", "Repositories"), user["public_repos"], "#C1440E"), (("Estrellas", "Stars"), stars, "#D98324"),
+        (("Seguidores", "Followers"), user["followers"], "#E8B04F"), (("Años en GitHub", "Years on GitHub"), years, "#7C8F4A")]
 total = sum(langs.values()) or 1
 top = sorted(langs.items(), key=lambda kv: -kv[1])[:5]
 
 F = "font-family=\"Georgia, 'Times New Roman', serif\""
-s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-label="Estadísticas de GitHub">',
+s = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-label="Estadísticas de GitHub / GitHub stats">',
      '<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A2D24"/><stop offset="1" stop-color="#33201A"/></linearGradient></defs>',
      '<rect x="0" y="0" width="410" height="270" rx="28" fill="url(#c)"/>',
-     '<rect x="430" y="0" width="430" height="270" rx="28" fill="url(#c)"/>',
-     f'<text x="34" y="52" {F} font-size="22" font-weight="bold" fill="#D98324">En números</text>',
-     f'<text x="464" y="52" {F} font-size="22" font-weight="bold" fill="#D98324">Lenguajes favoritos</text>']
+     '<rect x="430" y="0" width="430" height="270" rx="28" fill="url(#c)"/>']
+def both(attrs, es, en):
+    return lang("es", f'<text {attrs}>{escape(es)}</text>') + lang("en", f'<text {attrs}>{escape(en)}</text>')
+s.append(both(f'x="34" y="52" {F} font-size="22" font-weight="bold" fill="#D98324"', "En números", "In numbers"))
+s.append(both(f'x="464" y="52" {F} font-size="22" font-weight="bold" fill="#D98324"', "Lenguajes favoritos", "Top languages"))
+s.append(badge(722, 30))
 for i, (label, val, col) in enumerate(rows):
     y = 98 + i * 40
     s.append(f'<circle cx="42" cy="{y-6}" r="7" fill="{col}"/>')
-    s.append(f'<text x="62" y="{y}" {F} font-size="17" fill="#F2E3C6">{escape(label)}</text>')
+    s.append(both(f'x="62" y="{y}" {F} font-size="17" fill="#F2E3C6"', *label))
     s.append(f'<text x="376" y="{y}" {F} font-size="22" font-weight="bold" text-anchor="end" fill="#FFF4E0">{val}</text>')
 for i, (name, b) in enumerate(top):
     y = 92 + i * 34
