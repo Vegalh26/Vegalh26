@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=D98324&center=true&vCenter=true&width=620&lines=Dando+una+segunda+vida+a+juegos+antiguos+%F0%9F%8D%81;Un+byte+a+la+vez%2C+con+una+taza+de+t%C3%A9+al+lado+%F0%9F%8D%B5;Apps+%7C+Bots+%7C+APIs+%7C+Romhacking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=D98324&center=true&vCenter=true&width=620&lines=Dando+una+segunda+vida+a+juegos+antiguos+%F0%9F%8D%81;Un+byte+a+la+vez%2C+con+una+taza+de+caf%C3%A9+al+lado+%E2%98%95;Apps+%7C+Bots+%7C+APIs+%7C+Romhacking" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -19,17 +19,17 @@
 ## 🍁 Sobre mí
 
 - 🌱 Autodidacta y desarrolladora de **aplicaciones multiplataforma**
-- 🎮 Traduzco juegos retro (**PSP · PS Vita · PC · NDS · 3DS**): hacking y romhacking por amor al arte
+- 🎮 Traduzco juegos retro (**PSP · PS Vita · PC · NDS · 3DS**): hacking y romhacking por amor al arte. Ahora mismo, **Kamigami no Asobi** de PSP, con scripts en **Python** para extraer, editar y reempaquetar sus archivos
+- 🤖 Me pierdo entre **APIs**, bots y automatizaciones: mi bot avisa en Telegram de anuncios nuevos de **Wallapop** y **Vinted**
 - 🕸️ Creo webs random "porque sí" y experimentos raros
-- 🤖 Me pierdo entre **APIs**, bots y automatizaciones
-- 🍵 Siempre aprendiendo algo nuevo (o rompiendo algo viejo)
+- ☕ Siempre aprendiendo algo nuevo (o rompiendo algo viejo)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-té%20caliente-C1440E?style=flat-square" />
-  <img src="https://img.shields.io/badge/-juegos%20retro-D98324?style=flat-square" />
-  <img src="https://img.shields.io/badge/-otoño-E8B04F?style=flat-square&labelColor=E8B04F&color=E8B04F" />
-  <img src="https://img.shields.io/badge/-naturaleza-5C6B3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/-romhacking-8B5E3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/-café%20caliente-C1440E?style=flat" />
+  <img src="https://img.shields.io/badge/-juegos%20retro-D98324?style=flat" />
+  <img src="https://img.shields.io/badge/-otoño-D9A441?style=flat" />
+  <img src="https://img.shields.io/badge/-naturaleza-5C6B3C?style=flat" />
+  <img src="https://img.shields.io/badge/-romhacking-8B5E3C?style=flat" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
@@ -39,6 +39,15 @@
 <p align="center">
   <img src="assets/now.svg" width="560" alt="Ahora mismo" />
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
+
+## 🍯 Mis proyectos
+
+| Proyecto | Qué es |
+| --- | --- |
+| [**wallapop-alertas**](https://github.com/Vegalh26/wallapop-alertas) | Bot de Telegram con panel web que avisa de anuncios nuevos en Wallapop y Vinted, con filtros de precio e idioma, bajadas de precio y chollos · `Python` |
+| [**TraduccionKamigamiNoAsobi**](https://github.com/Vegalh26/TraduccionKamigamiNoAsobi) | Traducción al español de *Kamigami no Asobi* (PSP): herramientas para extraer y reempaquetar diálogos, fuentes y sistema del juego · `Python` |
 
 <p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
 
