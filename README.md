@@ -2,8 +2,10 @@
   <img src="assets/header.svg" alt="Vega · desarrolladora y traductora de juegos retro" width="100%" />
 </p>
 
+<p align="center"><sub>🌐 <b>ES ⇄ EN</b> · Las imágenes van cambiando entre español e inglés · The images switch between Spanish and English</sub></p>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=D98324&center=true&vCenter=true&width=620&lines=Dando+una+segunda+vida+a+juegos+antiguos+%F0%9F%8D%81;Un+byte+a+la+vez%2C+con+una+taza+de+caf%C3%A9+al+lado+%E2%98%95;Apps+%7C+Bots+%7C+APIs+%7C+Romhacking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=D98324&center=true&vCenter=true&width=620&lines=ES+%C2%B7+Dando+una+segunda+vida+a+juegos+antiguos+%F0%9F%8D%81;EN+%C2%B7+Giving+old+games+a+second+life+%F0%9F%8D%81;ES+%C2%B7+Un+byte+a+la+vez%2C+con+un+caf%C3%A9+al+lado+%E2%98%95;EN+%C2%B7+One+byte+at+a+time%2C+with+coffee+nearby+%E2%98%95;Apps+%7C+Bots+%7C+APIs+%7C+Romhacking" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -23,6 +25,17 @@
 - 🤖 Me pierdo entre **APIs**, bots y automatizaciones: mi bot avisa en Telegram de anuncios nuevos de **Wallapop** y **Vinted**
 - 🕸️ Creo webs random "porque sí" y experimentos raros
 - ☕ Siempre aprendiendo algo nuevo (o rompiendo algo viejo)
+
+<details>
+<summary>🌐 <b>Read in English</b></summary>
+
+- 🌱 Self-taught developer of **cross-platform apps**
+- 🎮 I translate retro games (**PSP · PS Vita · PC · NDS · 3DS**): hacking and romhacking for the love of it. Right now, **Kamigami no Asobi** for PSP, with **Python** scripts to extract, edit and repack its files
+- 🤖 I get lost in **APIs**, bots and automations: my bot sends Telegram alerts for new **Wallapop** and **Vinted** listings
+- 🕸️ I build random websites "just because" and odd experiments
+- ☕ Always learning something new (or breaking something old)
+
+</details>
 
 <p align="center">
   <img src="https://img.shields.io/badge/-café%20caliente-C1440E?style=flat" />
@@ -48,6 +61,16 @@
 | --- | --- |
 | [**wallapop-alertas**](https://github.com/Vegalh26/wallapop-alertas) | Bot de Telegram con panel web que avisa de anuncios nuevos en Wallapop y Vinted, con filtros de precio e idioma, bajadas de precio y chollos · `Python` |
 | [**TraduccionKamigamiNoAsobi**](https://github.com/Vegalh26/TraduccionKamigamiNoAsobi) | Traducción al español de *Kamigami no Asobi* (PSP): herramientas para extraer y reempaquetar diálogos, fuentes y sistema del juego · `Python` |
+
+<details>
+<summary>🌐 <b>Read in English</b></summary>
+
+| Project | What it is |
+| --- | --- |
+| [**wallapop-alertas**](https://github.com/Vegalh26/wallapop-alertas) | Telegram bot with a web dashboard that alerts you to new Wallapop and Vinted listings, with price and language filters, price drops and bargains · `Python` |
+| [**TraduccionKamigamiNoAsobi**](https://github.com/Vegalh26/TraduccionKamigamiNoAsobi) | Spanish translation of *Kamigami no Asobi* (PSP): tools to extract and repack the game's dialogue, fonts and system files · `Python` |
+
+</details>
 
 <p align="center"><img src="assets/divider.svg" width="600" alt="" /></p>
 
